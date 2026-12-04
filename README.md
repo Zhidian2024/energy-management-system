@@ -14,6 +14,13 @@
 
 **快速浏览**：在[功能与截图](#screenshots)查看产品界面，在[能源管理与能碳应用](#energy-applications)了解能耗监测、能量管理及能碳监测系统 / 能碳系统的业务范围；公开源码和独立产品工程的范围见[部署说明](./docs/DEPLOYMENT.md)。
 
+## 按能源管理任务阅读
+
+- **能源管理系统、能源管理与能量管理**：从[能源管理与能碳应用](#energy-applications)了解企业、工厂、园区及楼宇的用能管理场景。
+- **能耗监测与数据采集**：结合[采集工程](./YunPowerCollect)、[前后端工程](./YunPowerEMS)和[部署说明](./docs/DEPLOYMENT.md)，阅读设备数据进入业务平台的链路。
+- **能碳监测系统与能碳系统**：按[能碳业务说明](#energy-applications)阅读碳盘查、碳足迹和报表展示，再通过[项目团队](#contact)交流相应产品工程。
+- **界面与项目体验**：从[功能与截图](#screenshots)及[原项目演示入口](./docs/GITEE_README.md#十六演示地址)了解产品界面。
+
 ## 内容导航
 
 - [能源管理、能耗监测与能碳应用](#energy-applications)
