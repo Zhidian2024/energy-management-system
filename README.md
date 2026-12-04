@@ -1,4 +1,8 @@
-# 能源管理系统（EMS）｜云捷 EMS · 能碳监测系统 · 能耗监测
+# 能源管理系统（EMS）｜云捷 YunPower EMS · 能碳监测系统 · 能耗监测
+
+[中文](./README.md) · [English](./README_EN.md)
+
+**Energy Management System · Energy Monitoring · Energy & Carbon Management**
 
 **面向企业、工厂、园区与楼宇的能源管理、能耗监测和能碳管理项目。** 云捷 EMS 串联水、电、汽、热、油等能源数据的采集、上传、存储、计算、分析与可视化展示，服务于企业用能管理与运维场景。
 
@@ -121,6 +125,17 @@
 - [yunpower-gateway](./YunPowerEMS/yunpower-gateway) 与 [yunpower-auth](./YunPowerEMS/yunpower-auth)：网关与认证服务。
 - [yunpower-api](./YunPowerEMS/yunpower-api) 与 [yunpower-common](./YunPowerEMS/yunpower-common)：接口与通用模块。
 - [yunpower-modules](./YunPowerEMS/yunpower-modules) 与 [yunpower-visual](./YunPowerEMS/yunpower-visual)：业务服务与图形化管理模块。
+
+### 获取源码与产品演示
+
+```bash
+git clone https://github.com/Zhidian2024/energy-management-system.git
+cd energy-management-system
+```
+
+- **能源管理系统演示**：[演示地址与公开体验账号](./docs/GITEE_README.md#十六演示地址)。
+- **能碳监测系统演示**：同一演示章节收录能碳版与移动端产品体验入口，公开工程范围见 [部署说明](./docs/DEPLOYMENT.md)。
+- **工程入口**：Java 后端与 Vue 3 前端位于 [YunPowerEMS](./YunPowerEMS)，采集示例位于 [YunPowerCollect](./YunPowerCollect)，四个数据库的表结构位于 [sql](./sql)。
 
 ### 数据库与部署资料
 

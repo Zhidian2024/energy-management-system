@@ -4,7 +4,7 @@
 - 来源分支：master
 - 来源提交：`e33d27deaa2621e0faa73d617fc543b6177a204c`
 - 同步日期：2026-12-04
-- 目标：Zhidian2024/energy-management-beifen58
+- 目标：Zhidian2024/energy-management-system
 
 ## 同步范围
 
