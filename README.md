@@ -1,8 +1,8 @@
-# 能源管理系统（EMS）｜云捷 YunPower EMS · 能碳监测系统 · 能耗监测
+# 能源管理系统（云捷 YunPower EMS）
 
 [中文](./README.md) · [English](./README_EN.md)
 
-**Energy Management System · Energy Monitoring · Energy & Carbon Management**
+**Energy Management System · 能源管理 · 能耗监测 · 能量管理**
 
 **面向企业、工厂、园区与楼宇的能源管理、能耗监测和能碳管理项目。** 云捷 EMS 串联水、电、汽、热、油等能源数据的采集、上传、存储、计算、分析与可视化展示，服务于企业用能管理与运维场景。
 
@@ -10,7 +10,9 @@
 
 **源码范围**：以下功能介绍涵盖云捷 EMS 产品体系。采集工程原文明确标注为商业版功能的示例代码，计算、分片、可视化、告警与工单等商业模块的范围见 [使用前必读](./YunPowerCollect/使用前必读.md)。本仓库提供公开工程与示例，完整商业版、能碳版及移动端工程通过文末联系方式获取。
 
-[前后端源码](./YunPowerEMS) · [采集工程](./YunPowerCollect) · [部署说明](./docs/DEPLOYMENT.md) · [Gitee 原项目](https://gitee.com/guangdong122/energy-management) · [联系方式](#contact)
+[在线演示与体验账号](./docs/GITEE_README.md#十六演示地址) · [前后端源码](./YunPowerEMS) · [采集工程](./YunPowerCollect) · [部署说明](./docs/DEPLOYMENT.md) · [联系方式](#contact)
+
+**快速浏览**：在[功能与截图](#screenshots)查看产品界面，在[能源管理与能碳应用](#energy-applications)了解能耗监测、能量管理及能碳监测系统 / 能碳系统的业务范围；公开源码和独立产品工程的范围见[部署说明](./docs/DEPLOYMENT.md)。
 
 ## 内容导航
 
